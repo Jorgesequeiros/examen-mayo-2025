@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: exam2025
-        image: gcr.io/imat-td-2026/202308654/exam2025:latest
+        image: gcr.io/imat-td-2026-202308654/exam2025:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5000
